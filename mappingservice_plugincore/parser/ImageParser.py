@@ -2,7 +2,8 @@ import enum
 from abc import ABC, abstractmethod
 from typing import Tuple, Optional
 
-from src.model.ImageMD import ImageMD
+from mappingservice_plugincore.model.ImageMD import ImageMD
+
 
 class ImageParser(ABC):
 

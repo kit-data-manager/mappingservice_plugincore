@@ -2,7 +2,7 @@ from abc import ABC
 from collections import defaultdict
 from typing import Generic, Dict, List
 
-from mappingservice_plugincore.mappingservice_plugincore.model.types import DatasetTypeT, ImageMetadataT, AcquisitionT
+from mappingservice_plugincore.model.types import DatasetTypeT, ImageMetadataT, AcquisitionT
 
 class RunMD(Generic[DatasetTypeT, ImageMetadataT], ABC):
     """

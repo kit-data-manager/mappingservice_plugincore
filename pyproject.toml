@@ -12,11 +12,18 @@ authors = [
   { name = "Germaine Götzelmann", email = "germaine.goetzelmann@kit.edu" }
 ]
 dependencies = [
-  "pydantic"
+  "pydantic",
+  "jsonpath-ng",
+  "python-dateutil",
+  "xmltodict"
 ]
-optional-dependencies = [
-  "pytest"
+
+[project.optional-dependencies]
+test = [
+  "pytest",
+  "pytest-cov",
 ]
+
 
 [project.urls]
 Homepage = "https://github.com/GGoetzelmann/mappingservice_plugincore"

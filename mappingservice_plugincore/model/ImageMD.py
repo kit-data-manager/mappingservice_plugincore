@@ -2,7 +2,7 @@ from typing import Generic, Any
 
 from pydantic import BaseModel
 
-from mappingservice_plugincore.mappingservice_plugincore.model.types import ImageMetadataT
+from mappingservice_plugincore.model.types import ImageMetadataT
 
 class ImageMD(BaseModel, Generic[ImageMetadataT]):
     """
